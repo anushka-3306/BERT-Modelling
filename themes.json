@@ -1,0 +1,354 @@
+[
+  {
+    "theme_id": 0,
+    "name": "Dual-channel competition and cooperation strategies",
+    "original_label": "Dual-channel competition and cooperation strategies",
+    "label_candidates": [
+      "Dual-channel competition and cooperation strategies"
+    ],
+    "evidence": [
+      "The Online Retailer\u0092s Randomized Pricing Strategy to Compete With an Offline Retailer [SEP] Online businesses have become an important sector of the retail industry, generating fierce competition with",
+      "Cooperation or Co-Opetition? Optimal Offline Showroom Partnership for an Online Manufacturer Under Information Asymmetry [SEP] When an online manufacturer suffers from demand reduction and product ret",
+      "The Impact of Manufacturer\u0092s Direct Sales and Cost Information Asymmetry in a Dual-Channel Supply Chain with a Risk-Averse Retailer [SEP] With the development of electronic commerce, more and more man"
+    ],
+    "top_dois": [
+      "paper_97",
+      "paper_307",
+      "paper_65"
+    ],
+    "size": 37,
+    "cohesion_score": 0.9547,
+    "reasoning": "The excerpts collectively address interactions between online and offline channels, focusing on pricing, partnerships, and supply chain dynamics under asymmetric information."
+  },
+  {
+    "theme_id": 1,
+    "name": "Advancements in recommender systems research",
+    "original_label": "Advancements in recommender systems research",
+    "label_candidates": [
+      "Advancements in recommender systems research",
+      "Advancements in recommender systems"
+    ],
+    "evidence": [
+      "Similarity measure and instance selection for collaborative filtering [SEP] Collaborative filtering is used in recommender systems and e-commerce both to help customers find items they want to buy and",
+      "Predicting missing ratings in recommender systems: Adapted factorization approach [SEP] The paper presents a factorization-based approach to make predictions in recommender systems. These systems are ",
+      "Fusing recommendations for social bookmarking Web sites [SEP] Social bookmarking Web sites are rapidly growing in popularity. Recommender systems, a promising remedy to the information overload accomp"
+    ],
+    "top_dois": [
+      "paper_413",
+      "paper_235",
+      "paper_46"
+    ],
+    "size": 10,
+    "cohesion_score": 0.9574,
+    "reasoning": "All three papers address core challenges and innovations in recommender systems, spanning similarity measures, prediction techniques, and fusion strategies."
+  },
+  {
+    "theme_id": 2,
+    "name": "Electronic marketplaces for distributed transactions",
+    "original_label": "Electronic marketplaces for distributed transactions",
+    "label_candidates": [
+      "Electronic marketplaces for distributed transactions",
+      "Electronic marketplace infrastructures and governance"
+    ],
+    "evidence": [
+      "Contract E-negotiation in agricultural supply chains [SEP] Supply chains are made up of distributed, heterogeneous, and autonomous elements in dynamic relationship with one another. Agricultural suppl",
+      "A privacy-protecting business-analytics service for on-line transactions [SEP] Analysis of consumer-related and consumer-generated data is a very important way to measure the success of on-line retail",
+      "A system for principled matchmaking in an electronic marketplace [SEP] More and more resources are becoming available on the Web, and there is a growing need for infrastructures that, based on adverti"
+    ],
+    "top_dois": [
+      "paper_7",
+      "paper_359",
+      "paper_450"
+    ],
+    "size": 43,
+    "cohesion_score": 0.9287,
+    "reasoning": "The excerpts collectively emphasize digital platforms enabling autonomous, heterogeneous entities to engage in secure, data-driven exchanges."
+  },
+  {
+    "theme_id": 3,
+    "name": "Strategic impacts of web technologies in business",
+    "original_label": "Strategic impacts of web technologies in business",
+    "label_candidates": [
+      "Strategic impact of web technologies in business",
+      "Strategic impacts of web technologies in business"
+    ],
+    "evidence": [
+      "The search for strategic advantage from the World Wide Web [SEP] The rapid growth of the World Wide Web has opened up a new avenue for companies to market products and services and to disseminate info",
+      "Measuring e-commerce success: Applying the DeLone and McLean Information Systems Success Model [SEP] Information technology and the Internet have had a dramatic effect on business operations. Companie",
+      "Assimilation and diffusion of Web technologies in supply-chain management: An examination of key drivers and performance impacts [SEP] A key reason for the popularity of integrated supply-chain manage"
+    ],
+    "top_dois": [
+      "paper_340",
+      "paper_329",
+      "paper_268"
+    ],
+    "size": 64,
+    "cohesion_score": 0.9385,
+    "reasoning": "The excerpts collectively focus on the adoption, measurement, and performance impacts of web-based technologies in organizational contexts."
+  },
+  {
+    "theme_id": 4,
+    "name": "Online auction bidder behavior dynamics",
+    "original_label": "Online auction bidder behavior dynamics",
+    "label_candidates": [
+      "Online auction bidder behavior dynamics"
+    ],
+    "evidence": [
+      "The role of uncertainty stemming from product monetary value in online auctions: The case of search goods [SEP] This study strives to demonstrate that uncertainty in online auction transactions is par",
+      "The Role of Auction Duration in Bidder Strategies and Auction Prices [SEP] In online auction research, sellers\u0092 and buyers\u0092 strategies have been largely examined as separate research streams and their",
+      "Bidding Behavior in Dutch Auctions: Insights from a Structured Literature Review [SEP] The Dutch auction, also known as the descending-price auction or reverse clock auction, has a long-standing histo"
+    ],
+    "top_dois": [
+      "paper_398",
+      "paper_181",
+      "paper_22"
+    ],
+    "size": 23,
+    "cohesion_score": 0.9505,
+    "reasoning": "The three excerpts collectively focus on bidder strategies, uncertainty, and auction mechanisms in online auction environments."
+  },
+  {
+    "theme_id": 5,
+    "name": "Deceptive practices in digital advertising and auctions",
+    "original_label": "Deceptive practices in digital advertising and auctions",
+    "label_candidates": [
+      "Deceptive practices in digital advertising and auctions",
+      "Trust and deception in digital markets",
+      "Trust and fraud in digital advertising"
+    ],
+    "evidence": [
+      "Is there an on-line advertisers' dilemma? A study of click fraud in the pay-per-click model [SEP] This study develops a theoretical model, based on the theory of reasoned action and the concept of beh",
+      "The glitch in on-line advertising: A study of click fraud in pay-per-click advertisingPrograms [SEP] Click fraud is a growing concern for pay-per-click (PPC) advertising programs. An ethical behavior ",
+      "The role of reputation systems in reducing on-line auction fraud [SEP] On-line auction fraud is the most frequently reported Internet crime. This research investigates whether on-line reputation syste"
+    ],
+    "top_dois": [
+      "paper_107",
+      "paper_94",
+      "paper_47"
+    ],
+    "size": 14,
+    "cohesion_score": 0.9451,
+    "reasoning": "The excerpts collectively examine fraudulent behaviors (click fraud, auction fraud) and mechanisms (reputation systems) within digital platforms."
+  },
+  {
+    "theme_id": 6,
+    "name": "Digital pricing dynamics and consumer behavior",
+    "original_label": "Digital pricing dynamics and consumer behavior",
+    "label_candidates": [
+      "Digital pricing dynamics and consumer behavior"
+    ],
+    "evidence": [
+      "The sources of on-line price dispersion across product types: An integrative view of on-line search costs and price premiums [SEP] This article analyzes the price dispersion for products observed on t",
+      "Pricing on the internet and in conventional retail channels: A study of over-the-counter pharmaceutical products [SEP] Business-to-consumer (B2C) electronic commerce survived the near-disastrous dot.c",
+      "Image effects and rational inattention in internet-based selling [SEP] The frequency of occurrence of certain price points in Internet-based selling is investigated in order to determine what drives t"
+    ],
+    "top_dois": [
+      "paper_228",
+      "paper_206",
+      "paper_443"
+    ],
+    "size": 23,
+    "cohesion_score": 0.9398,
+    "reasoning": "The cluster examines online price dispersion, channel comparisons, and pricing strategies influenced by consumer search costs and inattention."
+  },
+  {
+    "theme_id": 7,
+    "name": "Digital consumer behavior and satisfaction",
+    "original_label": "Digital consumer behavior and satisfaction",
+    "label_candidates": [
+      "Digital consumer behavior and e-service evaluation",
+      "Digital consumer behavior and satisfaction"
+    ],
+    "evidence": [
+      "Contextual marketing and customer-orientation strategy for E-commerce: An empirical analysis [SEP] Theories from information systems and strategic marketing are integrated to develop a framework for u",
+      "Satisfaction with internet-based services: The role of expectations and desires [SEP] This research develops, operationalizes, and empirically tests a model for explaining/predicting the satisfaction ",
+      "On-line shopping behavior: Cross-country empirical research [SEP] Electronic commerce is a worldwide phenomenon. Many Internet users browse the Web for information on products and services, but very f"
+    ],
+    "top_dois": [
+      "paper_441",
+      "paper_284",
+      "paper_77"
+    ],
+    "size": 17,
+    "cohesion_score": 0.9547,
+    "reasoning": "The cluster focuses on online consumer interactions, satisfaction determinants, and cross-contextual e-commerce behaviors."
+  },
+  {
+    "theme_id": 8,
+    "name": "Digital Platform Ecosystems in Business Transformation",
+    "original_label": "Digital Platform Ecosystems in Business Transformation",
+    "label_candidates": [
+      "Digital Platform Ecosystems in Business Transformation",
+      "Digital Platform Ecosystems in Incumbent Sectors",
+      "Platformization and Digital Transformation in Ecosystems"
+    ],
+    "evidence": [
+      "Digital Transformation of Incumbent Pipeline Firms through Platformization [SEP] Advancements in digital technology necessitate a shift from traditional linear buyer-supplier value chains to a network",
+      "Challenges to Co-Creating Value in Nascent Platform Ecosystems: Gaps Between Theory and Practice [SEP] Digital platform ecosystems have formed profitable centers of gravity over the past decade. Howev",
+      "A Taxonomy of SME E-Commerce Platforms Derived from a Market-Level Analysis [SEP] Small and medium-size enterprises (SMEs) constitute a large and important sector of the U.S. and U.K. economies and e-"
+    ],
+    "top_dois": [
+      "paper_41",
+      "paper_106",
+      "paper_42"
+    ],
+    "size": 29,
+    "cohesion_score": 0.9469,
+    "reasoning": "The three excerpts collectively emphasize the role of digital platforms in reshaping traditional business models, value creation, and market structures across industries."
+  },
+  {
+    "theme_id": 9,
+    "name": "Digital platforms and creative collaboration",
+    "original_label": "Digital platforms and creative collaboration",
+    "label_candidates": [
+      "Digital platforms and creative collaboration",
+      "Digital platforms and human motivation in innovation"
+    ],
+    "evidence": [
+      "Company-Sponsored Online Co-Creation and Financial Incentives: The Impact of Intrinsic Motivation on Participation Intention [SEP] Participation in sponsored online co-creation is said to be driven pr",
+      "Enterprise Social Software Platforms and Team Improvisation [SEP] Enterprise social software platforms (ESSPs) have emerged as an important infrastructure that enables teams to perform in the turbulen",
+      "Fostering Creative Performance of Platform Crowdworkers: The Digital Feedback Dilemma [SEP] With crowdsourcing increasingly contributing to organizations\u0092 innovative performance, it becomes more and m"
+    ],
+    "top_dois": [
+      "paper_426",
+      "paper_495",
+      "paper_49"
+    ],
+    "size": 21,
+    "cohesion_score": 0.9567,
+    "reasoning": "The excerpts collectively emphasize digital platforms (e.g., ESSPs, co-creation, crowdsourcing) as enablers of collaborative and creative work, with a focus on incentives, feedback, and improvisation."
+  },
+  {
+    "theme_id": 10,
+    "name": "Digital signaling in service markets",
+    "original_label": "Digital signaling in service markets",
+    "label_candidates": [
+      "Digital signaling in service markets",
+      "Digital word-of-mouth and market performance",
+      "Digital Signals and Market Performance"
+    ],
+    "evidence": [
+      "How Electronic Word of Mouth Matters in Peer-to-Peer Accommodation: The Role of Price and Responsiveness [SEP] Under information asymmetry, electronic word of mouth (eWOM) is crucial to understanding ",
+      "Economic Success of Physicians in the Online Consultation Market: A Signaling Theory Perspective [SEP] E-consultation is considerably significant in today\u0092s highly competitive environment in reducing ",
+      "Online Review Helpfulness and Firms\u0092 Financial Performance: An Empirical Study in a Service Industry [SEP] This study aims to bridge a significant research gap in the electronic word-of-mouth (eWOM) l"
+    ],
+    "top_dois": [
+      "paper_202",
+      "paper_35",
+      "paper_467"
+    ],
+    "size": 15,
+    "cohesion_score": 0.9543,
+    "reasoning": "All three studies examine how online signals (eWOM, responsiveness, reviews) influence market outcomes in digital service contexts."
+  },
+  {
+    "theme_id": 11,
+    "name": "Digital Consumer Behavior in Online Reviews",
+    "original_label": "Digital Consumer Behavior in Online Reviews",
+    "label_candidates": [
+      "Digital Consumer Behavior in Online Reviews",
+      "Digital Consumer Behavior in Online Platforms",
+      "Consumer Behavior in Digital Marketplaces"
+    ],
+    "evidence": [
+      "Investigating the Streamer\u0092s Halo and Viewer\u0092s Bandwagon Effects in Live-stream Sales [SEP] The rapid growth of e-commerce, particularly through live streaming, has transformed the way consumers inter",
+      "Personalized Ranking of Online Reviews Based on Consumer Preferences in Product Features [SEP] Online consumer reviews (OCRs) can function as a venue for digital collaboration among various stakeholde",
+      "Differences in Mobile and Nonmobile Reviews: The Role of Perceived Costs in Review-Posting [SEP] This study investigates how the characteristics of mobile devices influence consumer review-posting beh"
+    ],
+    "top_dois": [
+      "paper_422",
+      "paper_137",
+      "paper_440"
+    ],
+    "size": 33,
+    "cohesion_score": 0.9529,
+    "reasoning": "All three papers examine consumer interactions with digital platforms, focusing on review dynamics, live-stream sales, and mobile vs. nonmobile review behaviors."
+  },
+  {
+    "theme_id": 12,
+    "name": "Psychosocial dynamics of social media information sharing",
+    "original_label": "Psychosocial dynamics of social media information sharing",
+    "label_candidates": [
+      "Psychosocial dynamics of social media information sharing",
+      "Psychosocial Drivers of eWOM Adoption",
+      "Psychosocial drivers of eWOM adoption"
+    ],
+    "evidence": [
+      "A Unified Model for the Adoption of Electronic Word of Mouth on Social Network Sites: Facebook as the Exemplar [SEP] Electronic word of mouth (eWOM) has gained increased attention from both practition",
+      "Beyond the credibility of electronic word of mouth: Exploring eWOM adoption on social networking sites from affective and curiosity perspectives [SEP] Social networking sites (SNSs) are one of the Web",
+      "Users\u0092 Psychological Perceptions of Information Sharing in the Context of Social Media: A Comprehensive Model [SEP] Internet users have been actively using social media to share various kinds of infor"
+    ],
+    "top_dois": [
+      "paper_272",
+      "paper_449",
+      "paper_397"
+    ],
+    "size": 16,
+    "cohesion_score": 0.9651,
+    "reasoning": "The three excerpts collectively emphasize the psychological and social factors influencing user behavior in sharing and adopting information on social media platforms."
+  },
+  {
+    "theme_id": 13,
+    "name": "Digital community engagement and sustainability",
+    "original_label": "Digital community engagement and sustainability",
+    "label_candidates": [
+      "Digital community engagement and sustainability"
+    ],
+    "evidence": [
+      "The Role of the Sense of Community in the Sustainability of Social Network Sites [SEP] ABSTRACT: The evolution of information technologies enables new forms of communication and facilitates the emerge",
+      "Good soldiers on the web: Understanding the drivers of participation in online communities of consumption [SEP] Effective consumer participation (CP) may greatly determine the success of an online com",
+      "Building Brand Community Relationships on Facebook Fan Pages: The Role of Perceived Interactivity [SEP] Based on the stimulus-organism-response model, this research proposes a model that illustrates t"
+    ],
+    "top_dois": [
+      "paper_372",
+      "paper_162",
+      "paper_139"
+    ],
+    "size": 17,
+    "cohesion_score": 0.9557,
+    "reasoning": "The excerpts collectively examine factors driving participation, sustainability, and relationship-building in online communities."
+  },
+  {
+    "theme_id": 14,
+    "name": "Omnichannel integration and consumer behavior",
+    "original_label": "Omnichannel integration and consumer behavior",
+    "label_candidates": [
+      "Omnichannel integration and consumer behavior",
+      "Omnichannel retail integration strategies"
+    ],
+    "evidence": [
+      "Links and effects of channel integration in the prepurchase and purchase stages of omnichannel retailers [SEP] Sales channel integration is promising, but consumers likely respond to integrations in v",
+      "Reducing Competitive Research Shopping With Cross-Channel Delivery [SEP] Retailers increasingly focus on preventing competitive research shopping through a closer integration of their retail channels.",
+      "Effects of Customer Heterogeneity on Participation Performance in Virtual Brand Community: A Two-Stage Semiparametric Approach [SEP] Studies have employed various performance measures to determine the"
+    ],
+    "top_dois": [
+      "paper_232",
+      "paper_299",
+      "paper_310"
+    ],
+    "size": 12,
+    "cohesion_score": 0.968,
+    "reasoning": "The excerpts collectively emphasize channel integration strategies and their impacts on consumer behavior across retail stages."
+  },
+  {
+    "theme_id": 15,
+    "name": "Digital Experience and Customer Loyalty Dynamics",
+    "original_label": "Digital Experience and Customer Loyalty Dynamics",
+    "label_candidates": [
+      "Digital Experience and Customer Loyalty Dynamics"
+    ],
+    "evidence": [
+      "A Hierarchical Model of Virtual Experience and Its Influences on the Perceived Value and Loyalty of Customers [SEP] Many businesses use virtual experience (VE) to enhance the overall customer experien",
+      "The Dimensions of M-Interactivity and Their Impacts in the Mobile Commerce Context [SEP] Despite the significance of mobile interactivity in business success, not much literature has focused on distin",
+      "Strengthening Loyalty of Online Gamers: Goal Gradient Perspective [SEP] The growing popularity of online gaming emphasizes the importance of understanding how loyalty among online gamers can be streng"
+    ],
+    "top_dois": [
+      "paper_334",
+      "paper_118",
+      "paper_302"
+    ],
+    "size": 13,
+    "cohesion_score": 0.9663,
+    "reasoning": "The three excerpts collectively emphasize how interactive digital experiences (virtual, mobile, or gaming) shape customer loyalty through perceived value and engagement."
+  }
+]
